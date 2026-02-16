@@ -1,111 +1,264 @@
 <!DOCTYPE html>
 <html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="32x32"
+      href="./assets/favicon-32x32.png"
+    />
 
-  <link rel="icon" type="image/png" sizes="32x32" href="./assets/favicon-32x32.png">
+    <title>Frontend Mentor | Audiophile e-commerce website</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  </head>
 
-  <title>Frontend Mentor | Audiophile e-commerce website</title>
-  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
-</head>
+  <body class="bg-[#f1f1f1]">
 
-<body>
-  Home
-  Headphones
-  Speakers
-  Earphones
+    <header class="bg-black text-white px-20">
+      <nav
+        class="w-full flex justify-between items-center border-b border-gray-700 py-7"
+      >
+        <img src="assets/shared/desktop/logo.svg" alt="Audiophile" />
+        <ul class="flex items-center gap-10 text-sm tracking-[0.2em] uppercase">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="headphones.html">Headphones</a></li>
+          <li><a href="speakers.html">Speakers</a></li>
+          <li><a href="earphones.html">Earphones</a></li>
+        </ul>
+        <img src="assets/shared/desktop/icon-cart.svg" alt="Cart" />
+      </nav>
+    </header>
 
-  
-  <!-- Cart Modal -->
-  Cart(3)
-  Remove All
+    <main class="px-20 py-20">
+      <div class="max-w-6xl mx-auto">
+        <button
+          
+        >
+          Go Back
+        </button>
 
-  XX99 MK II x1
-  $2,999
-  
-  XX59 x2
-  $899
-  
-  YX1 x1
-  $599
-  
-  Total $5,396
+        <div
+          class="mt-10 grid grid-cols-1 lg:grid-cols-3 gap-10 items-start"
+        >
+        
+          <section
+            class="lg:col-span-2 bg-white rounded-lg p-8 flex flex-col gap-8"
+          >
+            <h1 class="text-3xl tracking-[0.2em] uppercase font-bold">
+              Checkout
+            </h1>
 
-  Checkout
-  <!-- Cart modal end -->
+            <div class="flex flex-col gap-4">
+              <h2
+                class="text-xs uppercase tracking-[0.25em] text-amber-600 font-bold"
+              >
+                Billing details
+              </h2>
+              <div class="grid md:grid-cols-3 gap-5">
+                <div class="flex flex-col gap-2">
+                  <label class="text-xs font-bold uppercase tracking-[0.15em]"
+                    >Name</label
+                  >
+                  <input
+                    type="text"
+                    placeholder="Alexei Ward"
+                    class="border border-gray-300 rounded-lg px-4 py-3 text-sm focus:outline-none focus:border-amber-600"
+                  />
+                </div>
+                <div class="flex flex-col gap-2">
+                  <label class="text-xs font-bold uppercase tracking-[0.15em]"
+                    >Email Address</label
+                  >
+                  <input
+                    type="email"
+                    placeholder="alexei@mail.com"
+                    class="border border-gray-300 rounded-lg px-4 py-3 text-sm focus:outline-none focus:border-amber-600"
+                  />
+                </div>
+                <div class="flex flex-col gap-2">
+                  <label class="text-xs font-bold uppercase tracking-[0.15em]"
+                    >Phone Number</label
+                  >
+                  <input
+                    type="tel"
+                    placeholder="+1 202-555-0136"
+                    class="border border-gray-300 rounded-lg px-4 py-3 text-sm focus:outline-none focus:border-amber-600"
+                  />
+                </div>
+              </div>
+            </div>
 
-  
-  Go back
+            <div class="flex flex-col gap-4">
+              <h2
+                class="text-xs uppercase tracking-[0.25em] text-amber-600 font-bold"
+              >
+                Shipping info
+              </h2>
+              <div class="flex flex-col gap-5">
+                <div class="flex flex-col gap-2">
+                  <label class="text-xs font-bold uppercase tracking-[0.15em]"
+                    >Your Address</label
+                  >
+                  <input
+                    type="text"
+                    placeholder="1137 Williams Avenue"
+                    class="border border-gray-300 rounded-lg px-4 py-3 text-sm focus:outline-none focus:border-amber-600"
+                  />
+                </div>
+                <div class="grid md:grid-cols-3 gap-5">
+                  <div class="flex flex-col gap-2">
+                    <label
+                      class="text-xs font-bold uppercase tracking-[0.15em]"
+                      >ZIP Code</label
+                    >
+                    <input
+                      type="text"
+                      placeholder="10001"
+                      class="border border-gray-300 rounded-lg px-4 py-3 text-sm focus:outline-none focus:border-amber-600"
+                    />
+                  </div>
+                  <div class="flex flex-col gap-2">
+                    <label
+                      class="text-xs font-bold uppercase tracking-[0.15em]"
+                      >City</label
+                    >
+                    <input
+                      type="text"
+                      placeholder="New York"
+                      class="border border-gray-300 rounded-lg px-4 py-3 text-sm focus:outline-none focus:border-amber-600"
+                    />
+                  </div>
+                  <div class="flex flex-col gap-2">
+                    <label
+                      class="text-xs font-bold uppercase tracking-[0.15em]"
+                      >Country</label
+                    >
+                    <input
+                      type="text"
+                      placeholder="United States"
+                      class="border border-gray-300 rounded-lg px-4 py-3 text-sm focus:outline-none focus:border-amber-600"
+                    />
+                  </div>
+                </div>
+              </div>
+            </div>
 
-  Checkout
+          
+            <div class="flex flex-col gap-4">
+              <h2
+                class="text-xs uppercase tracking-[0.25em] text-amber-600 font-bold"
+              >
+                Payment details
+              </h2>
 
-  Billing details
-  Name
-  Email address
-  Phone number
+              <div class="grid md:grid-cols-3 gap-5 items-start">
+                <p
+                  class="text-xs font-bold uppercase tracking-[0.15em] md:col-span-1"
+                >
+                  Payment Method
+                </p>
+                <div class="flex flex-col gap-3 md:col-span-2">
+                  <label
+                    class="border border-gray-300 rounded-lg px-4 py-3 flex items-center gap-3 cursor-pointer hover:border-amber-600"
+                  >
+                    <input
+                      type="radio"
+                      name="payment-method"
+                      class="accent-amber-600"
+                      checked
+                    />
+                    <span class="text-sm font-bold">e-Money</span>
+                  </label>
+                  <label
+                    class="border border-gray-300 rounded-lg px-4 py-3 flex items-center gap-3 cursor-pointer hover:border-amber-600"
+                  >
+                    <input
+                      type="radio"
+                      name="payment-method"
+                      class="accent-amber-600"
+                    />
+                    <span class="text-sm font-bold">Cash on Delivery</span>
+                  </label>
+                </div>
+              </div>
 
-  Shipping info
-  Address
-  ZIP code
-  City
-  Country
+              <div class="grid md:grid-cols-2 gap-5">
+                <div class="flex flex-col gap-2">
+                  <label class="text-xs font-bold uppercase tracking-[0.15em]"
+                    >e-Money Number</label
+                  >
+                  <input
+                    type="text"
+                    placeholder="238521993"
+                    class="border border-gray-300 rounded-lg px-4 py-3 text-sm focus:outline-none focus:border-amber-600"
+                  />
+                </div>
+                <div class="flex flex-col gap-2">
+                  <label class="text-xs font-bold uppercase tracking-[0.15em]"
+                    >e-Money PIN</label
+                  >
+                  <input
+                    type="password"
+                    placeholder="6891"
+                    class="border border-gray-300 rounded-lg px-4 py-3 text-sm focus:outline-none focus:border-amber-600"
+                  />
+                </div>
+              </div>
+            </div>
+          </section>
 
-  Payment details
-  Payment method
-  e-Money
-  Cash on delivery
-  e-Money number
-  e-money PIN
+          
+          <div class="card-count w-[400px] p-5 flex flex-col gap-5 text-black bg-white rounded-lg">
+  <div class="flex justify-between items-center">
+    <span>Cart(0)</span>
+    <span>Remove All</span>
+  </div>
+    <div class="card-added-product flex flex-col gap-1">
+      
+    </div>
+    <div class="flex justify-between items-center ">
+      TOTAL
+      <span>$00000</span>
+    </div>
+    <button class="pay bg-amber-600 text-white font-bold py-1">Continue & Pay</button>
+</div>
+        </div>
+      </div>
+    </main>
 
-  The ‘Cash on Delivery’ option enables you to pay in cash when our delivery courier arrives 
-  at your residence. Just make sure your address is correct so that your order will not be cancelled.
-
-  Summary
-  XX99 MK II x1
-  $2,999
-
-  XX59 x2
-  $899
-
-  YX1 x1
-  $599
-
-  Total $5,396
-  Shipping $10
-  VAT $120
-
-  Grand total $5,526
-
-  Continue & pay
-
-
-  <!-- Success Modal -->
-  Thank you for your order
-  You will receive an email confirmation shortly.
-
-  XX99 MK II x 1
-  $2,999
-  and 2 other item(s)
-
-  Grand total
-  $5,526
-
-  Back to home
-  <!-- End success modal -->
-
-
-  Home
-  Headphones
-  Speakers
-  Earphones
-
-  Audiophile is an all in one stop to fulfill your audio needs. We're a small team of music lovers
-  and sound specialists who are devoted to helping you get the most out of personal audio. Come and
-  visit our demo facility - we’re open 7 days a week.
-
-  Copyright 2021. All Rights Reserved
-</body>
-
+   
+    <footer
+      class="w-full flex flex-col gap-10 px-20 mt-10 text-white bg-black py-15"
+    >
+      <div class="flex justify-between items-center">
+         <a href="index.html"><img src="assets/shared/desktop/logo.svg" alt="" /></a>
+        <ul class="flex items-center gap-8 font-bold text-xs tracking-[0.2em] uppercase">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="headphones.html">Headphones</a></li>
+          <li><a href="speakers.html">Speakers</a></li>
+          <li><a href="earphones.html">Earphones</a></li>
+        </ul>
+      </div>
+      <div class="flex items-end justify-between gap-10">
+        <p class="max-w-xl text-sm text-gray-300">
+          Audiophile is an all in one stop to fulfill your audio needs. We're a
+          small team of music lovers and sound specialists who are devoted to
+          helping you get the most out of personal audio. Come and visit our
+          demo facility - we’re open 7 days a week.
+        </p>
+        <div class="flex items-center gap-5">
+          <img src="assets/shared/desktop/icon-facebook.svg" alt="Facebook" />
+          <img src="assets/shared/desktop/icon-twitter.svg" alt="Twitter" />
+          <img src="assets/shared/desktop/icon-instagram.svg" alt="Instagram" />
+        </div>
+      </div>
+      <p class="text-xs text-gray-500">
+        Copyright 2021. All Rights Reserved
+      </p>
+    </footer>
+    <script src="checkout.js"></script>
+  </body>
 </html>
