@@ -1,0 +1,256 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="32x32"
+      href="./assets/favicon-32x32.png"
+    />
+
+    <title>Frontend Mentor | Audiophile e-commerce website</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  </head>
+
+  <style>
+  .hide{
+    display: none !important;
+  }
+</style>
+
+<body>
+     <header
+      class="bg-black mb-15 text-white px-20 flex items-center flex-col gap-30 bg-center bg-cover"
+    >
+      <nav class="w-full flex justify-between items-centerpy-7 py-10">
+        <img src="assets/shared/desktop/logo.svg" alt="" />
+        <ul class="flex items-center gap-10">
+          <li>Home</li>
+          <li>Headphones</li>
+          <li>Speakers</li>
+          <li>Earphones</li>
+        </ul>
+        <img class="icon-card" src="assets/shared/desktop/icon-cart.svg" alt="" />
+      </nav>
+    </header>
+    <span class=" px-20">Go back</span>
+    <div class="flex mt-10 flex-row-reverse gap-20 items-center px-20">
+      <div class="flex flex-col gap-5">
+        <div class="flex flex-col gap-5">
+          <span class="text-xl text-amber-600">NEW PRODUCT</span>
+          <h1 class="text-3xl font-bold name-product">
+            XX59 Headphones
+          </h1>
+          <p class="text-base text-gray-500">
+            Enjoy your audio almost anywhere and customize it to your specific
+            tastes with the XX59 headphones. The stylish yet durable versatile
+            wireless headset is a brilliant companion at home or on the move.	
+
+          </p>
+          <span class="text-xl font-bold">  $2,999</span>
+          <div class="flex gap-4 items-center">
+            <div
+              class="flex items-center gap-7 bg-gray-400 w-fit px-5 py-2 h-full"
+            >
+              <img class="minus" src="minus-sign.png" alt="" />
+              <span class="amount-product">1</span>
+              <img class="plus" src="add.png" alt="" />
+            </div>
+            <button class="add-card text-white bg-amber-600 py-2 px-7 w-fit">
+              See product
+            </button>
+          </div>
+        </div>
+      </div>
+      <img
+        class="rounded-lg w-[550px]"
+        src="assets/product-xx59-headphones/desktop/image-category-page-preview.jpg"
+        alt=""
+      />
+    </div>
+
+    <div class="flex items-center gap-10 px-20 w-full">
+      <div class="flex-1 flex flex-col gap-5">
+        <h1 class="text-4xl font-bold">Features</h1>
+        <p>
+          These headphones have been created from durable, high-quality
+          materials tough enough to take anywhere. Its compact folding design
+          fuses comfort and minimalist style making it perfect for travel.
+          Flawless transmission is assured by the latest wireless technology
+          engineered for audio synchronization with videos.
+
+        </p>
+        <p>
+          
+More than a simple pair of headphones, this headset features a pair of
+          built-in microphones for clear, hands-free calling when paired with a
+          compatible smartphone. Controlling music and calls is also intuitive
+          thanks to easy-access touch buttons on the earcups. Regardless of how
+          you use the XX59 headphones, you can do so all day thanks to an
+          impressive 30-hour battery life that can be rapidly recharged via
+          USB-C.
+        </p>
+      </div>
+      <div class="flex-1 flex flex-col gap-5">
+        <h1 class="text-4xl font-bold">In the box</h1>
+        <ul class="flex flex-col gap-3">
+          <li>
+            <span class="text-amber-700 font-bold">1x</span> Headphone unit
+          </li>
+          <li>
+            <span class="text-amber-700 font-bold">2x</span> Replacement earcups
+          </li>
+          <li><span class="text-amber-700 font-bold">1x</span> User manual</li>
+          <li>
+            <span class="text-amber-700 font-bold">1x </span> 3.5mm 5m audio
+            cable
+          </li>
+          
+        </ul>
+      </div>
+    </div>
+    <div class="flex items-center w-full px-20">
+     <div
+        class="grid grid-rows-2 mt-30 grid-cols-3 gap-5 items-center w-full content-center justify-center"
+      >
+        <img
+          class="col-span-1 row-span-1 rounded-lg w-full object-cover h-full"
+          src="assets/product-xx59-headphones/desktop/image-gallery-1.jpg"
+          alt=""
+        />
+
+        <img
+          class="col-span-2 row-span-2 w-full rounded-lg object-cover"
+          src="assets/product-xx59-headphones/desktop/image-gallery-3.jpg"
+          alt=""
+        />
+
+        <img
+          class="col-span-1 rounded-lg row-span-1 w-full h-full"
+          src="assets/product-xx59-headphones/desktop/image-gallery-2.jpg"
+          alt=""
+        />
+      </div>
+
+    </div>
+    <section class="flex justify-between w-full gap-10 h-[175px] mt-30 px-20">
+      <div
+        class="w-1/3 bg-gray-200 relative rounded-lg flex flex-col items-center justify-end p-5"
+      >
+        <img
+          class="right-25 absolute -top-15 w-40"
+          src="assets/shared/desktop/image-category-thumbnail-headphones.png"
+          alt=""
+        />
+        <div class="flex flex-col items-center gap-2">
+          <span class="font-bold text-xl">HEADPHONES</span>
+          <div class="flex items-center gap-3">
+            SHOP
+            <img src="assets/shared/desktop/icon-arrow-right.svg" alt="" />
+          </div>
+        </div>
+      </div>
+      <div
+        class="w-1/3 bg-gray-200 relative rounded-lg flex flex-col items-center justify-end p-5"
+      >
+        <img
+          class="right-25 absolute -top-15 w-40"
+          src="assets/shared/desktop/image-category-thumbnail-speakers.png"
+          alt=""
+        />
+        <div class="flex flex-col items-center gap-2">
+          <span class="font-bold text-xl">SPEAKERS</span>
+          <div class="flex items-center gap-3">
+            SHOP
+            <img src="assets/shared/desktop/icon-arrow-right.svg" alt="" />
+          </div>
+        </div>
+      </div>
+      <div
+        class="w-1/3 bg-gray-200 relative rounded-lg flex flex-col items-center justify-end p-5"
+      >
+        <img
+          class="right-20 absolute -top-15 w-40"
+          src="assets/shared/desktop/image-category-thumbnail-earphones.png"
+          alt=""
+        />
+        <div class="flex flex-col items-center gap-2">
+          <span class="font-bold text-xl">EARPHONES</span>
+          <div class="flex items-center gap-3">
+            SHOP
+            <img src="assets/shared/desktop/icon-arrow-right.svg" alt="" />
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="flex justify-between items-center gap-20 mt-30 px-20">
+      <div class="flex flex-col gap-5">
+        <h1 class="uppercase text-5xl">
+          Bringing you the <span class="text-orange-400">best</span> <br />
+          audio gear
+        </h1>
+        <p class="text-gray-500">
+          Located at the heart of New York City, Audiophile is the premier store
+          for high end headphones, earphones, speakers, and audio accessories.
+          We have a large showroom and luxury demonstration rooms available for
+          you to browse and experience a wide range of our products. Stop by our
+          store to meet some of the fantastic people who make Audiophile the
+          best place to buy your portable audio equipment.
+        </p>
+      </div>
+      <img
+        class="rounded-lg"
+        src="assets/shared/desktop/image-best-gear.jpg"
+        alt=""
+      />
+    </section>
+    <footer
+      class="w-full flex flex-col gap-10 px-20 mt-30 text-white bg-black py-15"
+    >
+      <div class="flex justify-between items-center">
+        <img src="assets/shared/desktop/logo.svg" alt="" />
+        <ul class="flex items-center gap-8 font-bold">
+          <li>Home</li>
+          <li>Headphones</li>
+          <li>Speakers</li>
+          <li>Earphones</li>
+        </ul>
+      </div>
+      <div class="flex items-end justify-between">
+        <p class="w-[600px]">
+          Audiophile is an all in one stop to fulfill your audio needs. We're a
+          small team of music lovers and sound specialists who are devoted to
+          helping you get the most out of personal audio. Come and visit our
+          demo facility - we’re open 7 days a week.
+        </p>
+        <div class="flex items-center gap-5">
+          <img src="assets/shared/desktop/icon-facebook.svg" alt="" />
+          <img src="assets/shared/desktop/icon-twitter.svg" alt="" />
+          <img src="assets/shared/desktop/icon-instagram.svg" alt="" />
+        </div>
+      </div>
+      Copyright 2021. All Rights Reserved
+    </footer>
+  
+
+
+<div class="hide card-count w-[400px] p-5 flex flex-col gap-5 text-black bg-slate-200 absolute top-20 right-30 rounded-lg">
+  <div class="flex justify-between items-center">
+    <span>Cart(0)</span>
+    <span>Remove All</span>
+  </div>
+    <div class="card-added-product flex flex-col gap-1">
+      
+    </div>
+    <div class="flex justify-between items-center ">
+      TOTAL
+      <span>$00000</span>
+    </div>
+    <button class="bg-amber-600 text-white font-bold py-1">CHECKOUT</button>
+</div>
+    <script src="xx59-headphone.js"></script>
+  </body>
+</html>
